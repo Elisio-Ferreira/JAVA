@@ -3,7 +3,7 @@ package aula05;
 public class Main {
     public static void main(String[] args) {
 
-        // HERANÇA
+
         ClinicoGeral c1 = new ClinicoGeral(true, true);
         c1.tratarPaciente();
         c1.receitar();
@@ -12,7 +12,7 @@ public class Main {
         c2.tratarPaciente();
         c2.fazerIncisao();
 
-        // RELACIONAMENTO
+
         Cliente cliente = new Cliente("João");
         Vendedor vendedor = new Vendedor("Maria");
 
