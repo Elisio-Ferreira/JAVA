@@ -9,25 +9,21 @@ public class Main {
         char opcao;
 
         do {
+            Funcionario f = new Funcionario();
 
-            System.out.print("Digite a matrícula: ");
-            int matricula = sc.nextInt();
+            System.out.print("Digite a matricula: ");
+            f.setMatricula(sc.nextInt());
             sc.nextLine();
 
             System.out.print("Digite o nome: ");
-            String nome = sc.nextLine();
+            f.setNome(sc.nextLine());
 
-            System.out.print("Digite o salário bruto: ");
-            double salarioBruto = sc.nextDouble();
-
-
-            Funcionario f = new Funcionario(matricula, nome, salarioBruto);
-
+            System.out.print("Digite o salario bruto: ");
+            f.setSalarioBruto(sc.nextDouble());
 
             f.exibirContracheque();
 
-
-            System.out.print("\nDeseja cadastrar outro funcionário? (s/n): ");
+            System.out.print("\nDeseja cadastrar outro funcionario? (s/n): ");
             opcao = sc.next().charAt(0);
 
         } while (opcao == 's' || opcao == 'S');
